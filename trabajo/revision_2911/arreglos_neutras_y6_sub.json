@@ -1,0 +1,83 @@
+{
+ "_que": "Y6: frases en NEUTRO para personas sin sexo comprobado (pedido del usuario 29-11-2026). tabla#fila: [trozo actual, trozo nuevo, por qué]",
+ "_dejadas": {
+  "sub_a01#11": "oye Kiryu (P1679 interviene en la pelea: お前らの事情に興味はねえ, fila 10); inglés «gramps»",
+  "sub_a01#115": "oye Kiryu (P1682: 俺がやってやろうか, fila 112; «Aléjate, Takayama»); inglés «buddy»",
+  "sub_a03#204": "habla Kiryu (responde el test para ir por la foto de Haruka; japonés ちまって/迷わねぇ)",
+  "sub_a03#226": "habla el otaku P2439, hombre: 僕ですか (fila 220), «mi Haruka-chan», «nerd»",
+  "sub_a06#9": "habla Kiryu: 俺は堅気だ",
+  "sub_a08#13": "habla el enmascarado de la pantalla, hombre: モニターの男 (fila 31), inglés «the guy on the screen» / «guy in mask» (filas 31 y 86)",
+  "sub_a08#47": "oye el chino P3328, hombre: 俺は祭汪会なんかじゃナイ (fila 50); «chino» además es nacionalidad que dice el inglés",
+  "sub_a08#52": "«primero» es adverbio (no cambia); oye Kiryu (P2811, 俺)",
+  "sub_a11#80": "oye Kiryu (P2821/P2822: 俺は今からお前らのスマホを..., 俺がそんな面倒する必要はねえ); inglés «Yessir»",
+  "sub_a12#3": "habla Kiryu: es su respuesta al correo de Date-san (la otra opción es fila 5; 仕方ねえ fila 4)",
+  "sub_a13#15": "habla Akaishizawa, hombre: 俺と勝負 (y 俺は赤石澤ってんだ, fila 9)",
+  "sub_a13#16": "oye Kiryu: «Kiryu-chi» en la misma frase",
+  "sub_a13#65": "habla Kiryu (P2501 contesta a «Eres un maldito genio, Kiryu-chi»; 実感はねぇが)",
+  "sub_a16#1": "oye Hikaru, la hostess (mujer): fila 0 «¿Esa no es... Hikaru?»",
+  "sub_a18#4": "oye Erina, la hostess (mujer): fila 1 «¡Ah, Kiryu-san!» y es la cita con Erina",
+  "sub_a18#38": "se refiere a Erina-chan, la hostess (mujer), nombrada en la misma frase",
+  "sub_a21#40": "oye Kiryu: es el reto de jonrones para su equipo («me uno a tu equipo», «un tipo fuerte como tú»)",
+  "sub_a24#80": "«Eres linda» se dice a la chica del chat P3158 (この女の子, fila 72; «¿Crees que soy linda?» fila 84)",
+  "sub_a25#86": "oye Kiryu: «¡Kiryu-san!» en la misma frase (桐生さん)",
+  "sub_a25#131": "oye Kiryu: la evaluación de RIZAP es para Kiryu («Bienvenido de nuevo, Kiryu-san», fila 121)",
+  "sub_a25#137": "habla Kiryu: contesta a «¿Qué tal, Kiryu-san?» (fila 136); よろしく頼むぜ",
+  "sub_a25#168": "oye Kiryu: la evaluación de RIZAP es para Kiryu («¡Fue fantástico, Kiryu-san!», fila 160)",
+  "sub_a26#78": "oye el retador, hombre: 僕と戦う気になりましたか (fila 70, mismo personaje que dice «¡Vencí a Kiryu-san!») y «como ganador» (fila 80)",
+  "sub_b01#116": "oye Kiryu (P1779: 俺が相手になる); japonés おっさん, inglés «gramps»",
+  "sub_b04#67": "habla el viejo P3288, hombre: わし; Kiryu lo llama じいさん (fila 66)",
+  "sub_b14#26": "oye Kiryu: «Kiryu-san» en la fila 23 de la misma charla",
+  "sub_b15#15": "oye Kiryu: «Kiryu-san» en la fila 12 de la misma charla",
+  "sub_b16#15": "oye Kiryu: «Kiryu-san» en la fila 13 de la misma charla",
+  "sub_b16#106": "oye Tsubasa Kanamizawa, hombre: 会長の息子で若社長の金見澤翼 (sub_b15 fila 37), inglés «heir»",
+  "sub_b17#12": "oye Hatakeyama-san, hombre: 僕の大事なもの (fila 4)",
+  "sub_b18#4": "habla Kiryu: すまんな / いいぜ行くか (fila 2)",
+  "sub_b19#9": "oye Gen-san, hombre: 恨むぜママ (fila 8), y en la fila 60 俺の十八番",
+  "sub_b19#66": "oye Gen-san, hombre: 快適だぜ (fila 67); la Mama dice «él sabe más que yo» (fila 68)",
+  "sub_b20#16": "oye Ando-san, hombre: inglés «he» (filas 21, 25 y 28: «Ando-san said he'll be coming later»)",
+  "sub_b20#24": "oye Kiryu: «¡Oh, Kiryu-san!» en la misma frase",
+  "sub_b20#35": "habla Kiryu (pensamiento, igual que P2859: va a la casa de empeño Otafuku a ver a Ando)",
+  "sub_b21#14": "habla Kiryu: すまんな; fila 10 piensa en Kaneko-san",
+  "sub_b22#31": "es la carta de Kiryu a la Mama del bar (mujer: あら/わね; «tú lo has hecho así», «la primera vez que compartí una copa contigo»)",
+  "sub_b22#163": "plural de un grupo con hombres (P3066 気にすんな, P3068 待ちくたびれたぜ / 俺も賛成だ): masculino plural correcto",
+  "sub_b22#179": "habla Kiryu: 酔っちまった / また来るぜ (fila 182)",
+  "sub_b23#89": "oye Kiryu: Isao le pide salir a pescar (filas 85-88 «Kiryu-san»; P2899 contesta «Hecho»)",
+  "sub_b23#108": "oye Amano (P3171), mujer: es la que vende el pescado (fila 24) y paga a Kiryu; P3260 la llama «chica» (fila 59)",
+  "sub_b24#18": "habla Isao, hombre: わしが適当につけた",
+  "sub_b24#47": "oye Kiryu: P2901 contesta «Entendido» (va a pescar el pulpo)",
+  "sub_b24#50": "oye Kiryu: «Oh, Kiryu-san» en la misma frase",
+  "sub_b24#58": "habla el beisbolista estrella, hombre: 僕はずっと待っています (fila 53) y 食った食った",
+  "sub_b24#59": "oye el beisbolista estrella, hombre: 僕 (fila 53)",
+  "sub_b24#63": "habla el beisbolista estrella, hombre: 僕 (fila 53)",
+  "sub_b24#78": "habla Isao, el pescador del barco (hombre): dialecto けん/のぅ igual que P3264/P3266 (わし)",
+  "sub_b26#91": "habla Saigo, hombre: inglés «he» (filas 4, 8, 95-97, 111)",
+  "sub_b26#109": "oye Kiryu: «Kiryu-kun» en la fila 108",
+  "sub_b26#135": "oye Saigo, hombre: inglés «he's strong» (fila 111), «He's trying to lure me out» (fila 95)",
+  "sub_b25#73": "la misma frase inglesa sale en 5 sitios: va el NEUTRO de csv#1679 («No digas tonterías.»), que vale también para Amano (29-11, claude1)"
+ },
+ "sub_a05#280": [
+  "estoy un poco perdido",
+  "me perd` un poco",
+  "neutro: perdido (desconocido con Hiji, sexo sin prueba; japonés 私...かな no decide)"
+ ],
+ "sub_b05#125": [
+  "Estoy enamorado",
+  "Me enamoré",
+  "neutro: enamorado (niño del público, sexo sin prueba)"
+ ],
+ "sub_b05#128": [
+  "estén listos para jugar",
+  "tengan ganas de jugar",
+  "neutro: listos (grupo de niños del público, sexo sin prueba)"
+ ],
+ "sub_b07#151": [
+  "orgulloso",
+  "orgullosa",
+  "ERROR: habla una mujer (madre/familia de Shizuko): japonés 偉いわね (わね = mujer)"
+ ],
+ "sub_b20#121": [
+  "avergonzado",
+  "avergonzada",
+  "ERROR: P3104 es la Mama (mujer): やだ…きゃ～, y en la fila 132-133 «hasta Mama está llorando» mientras P3104 llora"
+ ]
+}

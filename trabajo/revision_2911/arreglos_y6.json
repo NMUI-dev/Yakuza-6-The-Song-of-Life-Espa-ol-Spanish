@@ -1,0 +1,28 @@
+{
+ "_que": "Arreglos de género del Yakuza 6 (27-11-2026, claude1; genero_y6.py + revisión a mano). tabla#fila: [antes, ahora, quién y por qué]",
+ "caba_sora#412": [
+  "Tú también eres bastante linda.",
+  "Tú también eres bastante lindo.",
+  "Sora a Kiryu (japonés: 桐生さんもかわいいですよ, «Kiryu-san también es mono»)"
+ ],
+ "sub_a05#107": [
+  "Al final sí eres solo un humano, ¿no?",
+  "Al final sí eres solo una humana, ¿no?",
+  "Kiryu a Hiji (la IA, siempre en femenino)"
+ ],
+ "sub_b25#87": [
+  "¿Estás seguro de esto?",
+  "¿Estás segura de esto?",
+  "Kiryu a Amano (mujer) cuando le paga de más"
+ ],
+ "sub_a03#173": [
+  "Debido al retiro conflictivo de Haruka-san, todos sus artículos han desaparecido\r\nde las estanterías. Eso ha hecho subir muchísimo el precio de reventa.",
+  "Por el retiro conflictivo de Haruka-san, sus artículos\r\nse agotaron y su precio de reventa subió muchísimo.",
+  "ANCHO: 80 letras en un renglón (el inglés más largo de todo el juego: 73)"
+ ],
+ "main12#646": [
+  "Daidoji creyó que el Yamato Mk. II era un riesgo necesario para la\r\nsupervivencia de Japón y, sin consultar a nadie, desvió fondos a nuestro favor.",
+  "Daidoji creyó que el Yamato Mk. II era un riesgo necesario\r\npara que Japón sobreviviera, y por su cuenta nos desvió fondos.",
+  "ANCHO: 79 letras en un renglón (máximo inglés: 73)"
+ ]
+}

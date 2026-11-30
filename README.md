@@ -2,7 +2,7 @@
 
 ## Para jugar / To play
 
-**No descargues el código (botón verde «Code»): no trae la traducción lista.** Descarga el zip de la última versión en **[Releases](https://github.com/NMUI-dev/Yakuza-6-The-Song-of-Life-Espa-ol-Spanish/releases/latest)** (`Yakuza.6.-.Traduccion.al.espanol.v1.0.5.zip`), descomprímelo en una carpeta, haz doble clic en **`INSTALAR o QUITAR.bat`** y escribe `1` (instalar). El instalador encuentra el juego de Steam solo y guarda una copia de los archivos originales para poder quitarla. Lee el `LEEME.txt` del zip.
+**No descargues el código (botón verde «Code»): no trae la traducción lista.** Descarga el zip de la última versión en **[Releases](https://github.com/NMUI-dev/Yakuza-6-The-Song-of-Life-Espa-ol-Spanish/releases/latest)** (`Yakuza.6.-.Traduccion.al.espanol.v1.0.6.zip`), descomprímelo en una carpeta, haz doble clic en **`INSTALAR o QUITAR.bat`** y escribe `1` (instalar). El instalador encuentra el juego de Steam solo y guarda una copia de los archivos originales para poder quitarla. Lee el `LEEME.txt` del zip.
 
 *Do not download the source (green «Code» button): it does not contain the ready translation.* Get the zip from **[Releases](https://github.com/NMUI-dev/Yakuza-6-The-Song-of-Life-Espa-ol-Spanish/releases/latest)**, unzip it into a folder, double-click **`INSTALAR o QUITAR.bat`** and type `1` (install). The installer finds the Steam game by itself and backs up the original files so it can be removed.
 
@@ -13,7 +13,7 @@
 The rest of this page is the source code, for people who want to rebuild or check the mod.
 
 Source code and translation data for the fan-made Spanish (Latin American neutral) translation of
-*Yakuza 6: The Song of Life* (Steam, PC). Release v1.0.5.
+*Yakuza 6: The Song of Life* (Steam, PC). Release v1.0.6.
 
 **This repository contains no game files.** Everything here is our own scripts, the translated text and the
 specifications used to redraw in-image text. To build the mod you need your own copy of the game from Steam.
@@ -36,6 +36,18 @@ option 2 restores the backup. It downloads nothing and runs nothing else.
 
 The translation tools (`herramienta_traduccion.py extraer|aplicar`) and the step-by-step guide are in a
 [separate repository](https://github.com/NMUI-dev/Yakuza-6-Herramientas-de-traduccion), which includes ParTool and reARMP.
+
+## v1.0.6
+
+- Gender by who really speaks (`trabajo/revision_2911/`), the same review as Yakuza 5 v1.0.11. Each cutscene subtitle
+  stores the speaker id (`herramientas/genero_y6.py`, with the Japanese text); the voice file of each id gives the sex
+  (`speech_*_f_*` = female). 6 lines had the wrong gender (Shizuko's mother, the Mama, a messenger, Sora, Hiji, Amano).
+- User rule: when the game never says whether a character is a man or a woman, the line is gender-neutral (29 lines:
+  live chat viewers, mahjong players, unnamed people; `neutras_y6.py`, checked by `validar_neutras_y6.py`).
+- 55 texts with an extra line break: the English has a stray `\r` (no `\n`) that does not break the line, and the tool
+  had turned it into a real break (`saltos_sueltos.py`). 2 cutscene subtitles were too wide.
+- Built with `armar_v106.py` (fixes put by their English text, apply, compare cell by cell with the published v1.0.5:
+  20 tables, only the intended cells change; a second extract of the build matches every row).
 
 ## v1.0.5
 
@@ -86,6 +98,7 @@ trabajo/imagenes/atlas_hechos/*.json   per-texture specs: box, English text, Spa
 trabajo/imagenes_ui/*.json   specs for title/pause/mission banners (atlas_es.json, rotulos_es.json)
 entrega/               installer, exactly as shipped
 terceros/reARMP/       reARMP (Ret-HZ, GPL-2.0), copied to herramientas/reARMP by PREPARAR TODO.bat
+trabajo/revision_2911/        v1.0.6 review: gender by speaker, neutral lines, stray line breaks, build
 trabajo/revision_contexto_0611/ v1.0.5 review: scene-by-scene review, fixes and their reasons, build and checks
 trabajo/revision_steam_0511/   v1.0.4 review: fixes, speakers and their gender, review scripts
 ```
